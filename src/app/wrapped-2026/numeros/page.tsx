@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 export default function NumerosPage() {
   return (
     <>
-      <SiteHeader solid current="numeros" />
+      <SiteHeader solid />
       <main id="conteudo">
         <header className="w26-data-hero">
           <p className="w26-kicker">Novo Ciclo · Wrapped 2026</p>

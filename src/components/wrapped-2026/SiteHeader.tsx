@@ -2,12 +2,10 @@ import Link from "next/link";
 
 type SiteHeaderProps = {
   solid?: boolean;
-  current?: "episodios" | "numeros" | "creditos";
+  current?: "creditos";
 };
 
 const NAV = [
-  { key: "episodios" as const, href: "/wrapped-2026#episodios", label: "Episódios" },
-  { key: "numeros" as const, href: "/wrapped-2026/numeros", label: "Números" },
   { key: "creditos" as const, href: "/wrapped-2026/creditos", label: "Créditos" },
 ];
 

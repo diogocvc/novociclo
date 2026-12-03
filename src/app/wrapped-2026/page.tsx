@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 export default function Wrapped2026Home() {
   return (
     <>
-      <SiteHeader current="episodios" />
+      <SiteHeader />
       <main id="conteudo">
         <section className="w26-hero" aria-labelledby="wrapped-titulo">
           <div className="w26-hero__media">
@@ -80,11 +80,11 @@ export default function Wrapped2026Home() {
               <p>A primeira temporada em números</p>
               <span>Descubra o que aconteceu nos primeiros meses do novo ciclo.</span>
               <Link className="w26-button" href="/wrapped-2026/numeros">
-                Veja os números
+                <u>Veja os números</u>
                 <ArrowRight className="w26-arrow" />
               </Link>
               <a className="w26-callout__episodes" href="#episodios">
-                Explorar episódios
+                <u>Explorar episódios</u>
                 <ArrowRight className="w26-arrow" />
               </a>
             </aside>
