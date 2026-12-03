@@ -33,6 +33,10 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://novociclo-red.vercel.app/2026/12/03</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://novociclo-red.vercel.app/2026/12/02</loc>
     <priority>0.7</priority>
   </url>
