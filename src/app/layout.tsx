@@ -31,6 +31,9 @@ const barlowCondensed = Barlow_Condensed({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://novociclo.xyz"
+  ),
   title: "Novo Ciclo — Rumo à Copa do Mundo 2030",
   description:
     "Acompanhe diariamente a reconstrução da Seleção Brasileira rumo ao hexacampeonato mundial em 2030.",

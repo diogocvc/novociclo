@@ -13,6 +13,18 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://novociclo-red.vercel.app/wrapped-2026</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://novociclo-red.vercel.app/wrapped-2026/numeros</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://novociclo-red.vercel.app/wrapped-2026/creditos</loc>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://novociclo-red.vercel.app/creditos</loc>
     <priority>0.3</priority>
   </url>
@@ -137,10 +149,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://novociclo-red.vercel.app/2026/10/13</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://novociclo-red.vercel.app/2026/10/11</loc>
     <priority>0.7</priority>
   </url>
@@ -213,14 +221,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://novociclo-red.vercel.app/2026/09/18</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://novociclo-red.vercel.app/2026/09/17</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://novociclo-red.vercel.app/2026/09/16</loc>
     <priority>0.7</priority>
   </url>
@@ -242,10 +242,6 @@
   </url>
   <url>
     <loc>https://novociclo-red.vercel.app/2026/09/08</loc>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://novociclo-red.vercel.app/2026/09/01</loc>
     <priority>0.7</priority>
   </url>
   <url>
@@ -443,5 +439,29 @@
   <url>
     <loc>https://novociclo-red.vercel.app/2026/07/05</loc>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://novociclo-red.vercel.app/wrapped-2026/episodio/dia-zero</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://novociclo-red.vercel.app/wrapped-2026/episodio/o-sequestro</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://novociclo-red.vercel.app/wrapped-2026/episodio/novos-personagens</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://novociclo-red.vercel.app/wrapped-2026/episodio/disputa-pela-estrela</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://novociclo-red.vercel.app/wrapped-2026/episodio/nova-geracao</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://novociclo-red.vercel.app/wrapped-2026/episodio/final</loc>
+    <priority>0.6</priority>
   </url>
 </urlset>

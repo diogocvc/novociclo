@@ -1,4 +1,5 @@
 import { getAllChapters } from "@/lib/content";
+import { episodes } from "@/data/wrapped-2026-edition";
 
 const DEFAULT_SITE_URL = "https://novociclo-red.vercel.app";
 
@@ -6,6 +7,9 @@ const STATIC_ROUTES = [
   { path: "", priority: "1.0" },
   { path: "/sobre", priority: "0.6" },
   { path: "/wrapped", priority: "0.5" },
+  { path: "/wrapped-2026", priority: "0.6" },
+  { path: "/wrapped-2026/numeros", priority: "0.5" },
+  { path: "/wrapped-2026/creditos", priority: "0.3" },
   { path: "/creditos", priority: "0.3" },
   { path: "/contato", priority: "0.3" },
 ];
@@ -22,6 +26,10 @@ export function generateSitemap(siteUrl?: string): string {
     ...chapters.map((c) => ({
       loc: `${baseUrl}/${c.slug}`,
       priority: "0.7",
+    })),
+    ...episodes.map((episode) => ({
+      loc: `${baseUrl}/wrapped-2026/episodio/${episode.slug}`,
+      priority: "0.6",
     })),
   ];
 

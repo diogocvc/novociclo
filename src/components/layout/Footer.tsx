@@ -41,6 +41,9 @@ export default function Footer() {
           <Link href="/contato" className="uppercase tracking-wider hover:text-green-primary transition-colors">
             Contato
           </Link>
+          <Link href="/wrapped-2026" className="uppercase tracking-wider hover:text-green-primary transition-colors">
+            Wrapped 2026
+          </Link>
         </div>
       </div>
       <p className="text-center text-xs text-gray-medium">
