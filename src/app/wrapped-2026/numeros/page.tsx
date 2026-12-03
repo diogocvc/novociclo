@@ -13,7 +13,6 @@ import {
   SourceMonthChart,
   ThemeMultiples,
 } from "@/components/wrapped-2026/charts";
-import { ArrowRight } from "@/components/wrapped-2026/icons";
 
 const description =
   "Os números do Wrapped 2026: protagonistas, temas, descobertas e fontes dos primeiros 148 dias do novo ciclo da Seleção Brasileira.";
@@ -195,7 +194,6 @@ export default function NumerosPage() {
           </h2>
           <Link className="w26-button" href="/wrapped-2026">
             Voltar à temporada
-            <ArrowRight className="w26-arrow" />
           </Link>
         </section>
 

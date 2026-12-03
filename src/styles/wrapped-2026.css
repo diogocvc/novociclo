@@ -326,10 +326,6 @@
   transform: none;
 }
 
-.w26-callout__episodes {
-  display: none;
-}
-
 /* ---------- Episode rail ---------- */
 
 .w26-rail {
@@ -1832,9 +1828,17 @@
     text-align: center;
   }
 
-  .w26-hero__intro,
-  .w26-hero__actions {
+  .w26-hero__intro {
     display: none;
+  }
+
+  .w26-hero__actions {
+    position: absolute;
+    inset: auto 20px 24px;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    margin: 0;
   }
 
   .w26-callout {
@@ -1860,24 +1864,8 @@
     margin-top: 15px;
   }
 
-  .w26-callout__episodes {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0;
-    margin-top: 8px;
-    color: var(--paper);
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 1;
-    letter-spacing: 0.03em;
-    text-transform: uppercase;
-  }
-
-  .w26-callout__episodes .w26-arrow {
-    width: 18px;
-    height: 18px;
-    margin-left: 6px;
+  .w26-callout .w26-button .w26-arrow {
+    display: none;
   }
 
   .w26-rail {

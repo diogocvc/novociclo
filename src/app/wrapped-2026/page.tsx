@@ -83,10 +83,6 @@ export default function Wrapped2026Home() {
                 <u>Veja os números</u>
                 <ArrowRight className="w26-arrow" />
               </Link>
-              <a className="w26-callout__episodes" href="#episodios">
-                <u>Explorar episódios</u>
-                <ArrowRight className="w26-arrow" />
-              </a>
             </aside>
           </div>
         </section>

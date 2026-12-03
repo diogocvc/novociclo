@@ -3,7 +3,6 @@ import Link from "next/link";
 import { credits } from "@/data/wrapped-2026-edition";
 import SiteHeader from "@/components/wrapped-2026/SiteHeader";
 import SiteFooter from "@/components/wrapped-2026/SiteFooter";
-import { ArrowRight } from "@/components/wrapped-2026/icons";
 
 const description =
   "Ficha, método e fontes do Wrapped 2026 — À Procura da Estrela, uma produção editorial independente do Novo Ciclo.";
@@ -143,7 +142,6 @@ export default function CreditosPage() {
             <p>A sexta estrela ainda está distante. Mas a busca já começou.</p>
             <Link className="w26-button" href="/wrapped-2026">
               Voltar para o início
-              <ArrowRight className="w26-arrow" />
             </Link>
           </footer>
         </div>
