@@ -1,0 +1,2581 @@
+{
+  "meta": {
+    "title": "Novo Ciclo Wrapped 2026",
+    "subtitle": "148 dias rumo a 2030",
+    "start": "2026-07-05",
+    "end": "2026-11-29",
+    "days": 148,
+    "weeks": 21,
+    "emptyPosts": [
+      "2026-07-25"
+    ],
+    "generatedFrom": "data/dataset.json",
+    "wordsPerMinute": 200
+  },
+  "totals": {
+    "posts": 100,
+    "news": 353,
+    "destaques": 99,
+    "references": 254,
+    "words": 15698,
+    "readingMinutes": 79,
+    "sources": 13,
+    "avgNewsPerPost": 3.53,
+    "avgWordsPerPost": 157.0,
+    "avgReadingMinutes": 0.8
+  },
+  "periods": {
+    "anc": {
+      "label": "Antes do Novo Ciclo",
+      "start": "2026-07-05",
+      "end": "2026-07-10",
+      "posts": 6,
+      "news": 19,
+      "words": 829,
+      "readingMinutes": 5,
+      "share": 5.4
+    },
+    "dnc": {
+      "label": "Novo Ciclo",
+      "start": "2026-07-11",
+      "end": "2026-11-29",
+      "posts": 94,
+      "news": 334,
+      "words": 14869,
+      "readingMinutes": 75,
+      "share": 94.6
+    }
+  },
+  "monthly": [
+    {
+      "key": "2026-07",
+      "label": "Julho",
+      "posts": 23,
+      "news": 52,
+      "words": 3052,
+      "readingMinutes": 16,
+      "topTheme": "reconstrucao",
+      "topSource": "ge",
+      "start": "2026-07-05",
+      "end": "2026-07-30"
+    },
+    {
+      "key": "2026-08",
+      "label": "Agosto",
+      "posts": 25,
+      "news": 128,
+      "words": 4067,
+      "readingMinutes": 21,
+      "topTheme": "crise-fifa",
+      "topSource": "Band Esportes",
+      "start": "2026-08-03",
+      "end": "2026-08-29"
+    },
+    {
+      "key": "2026-09",
+      "label": "Setembro",
+      "posts": 16,
+      "news": 90,
+      "words": 2937,
+      "readingMinutes": 15,
+      "topTheme": "reconstrucao",
+      "topSource": "Placar",
+      "start": "2026-09-08",
+      "end": "2026-09-30"
+    },
+    {
+      "key": "2026-10",
+      "label": "Outubro",
+      "posts": 16,
+      "news": 41,
+      "words": 2593,
+      "readingMinutes": 13,
+      "topTheme": "reconstrucao",
+      "topSource": "Placar",
+      "start": "2026-10-01",
+      "end": "2026-10-31"
+    },
+    {
+      "key": "2026-11",
+      "label": "Novembro",
+      "posts": 20,
+      "news": 42,
+      "words": 3049,
+      "readingMinutes": 16,
+      "topTheme": "reconstrucao",
+      "topSource": "Placar",
+      "start": "2026-11-03",
+      "end": "2026-11-29"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Placar",
+      "count": 143,
+      "firstSeen": "2026-08-03"
+    },
+    {
+      "name": "ge",
+      "count": 86,
+      "firstSeen": "2026-07-05"
+    },
+    {
+      "name": "Band Esportes",
+      "count": 72,
+      "firstSeen": "2026-08-03"
+    },
+    {
+      "name": "UOL Esporte",
+      "count": 40,
+      "firstSeen": "2026-07-20"
+    },
+    {
+      "name": "UOL",
+      "count": 3,
+      "firstSeen": "2026-07-05"
+    },
+    {
+      "name": "Folha",
+      "count": 2,
+      "firstSeen": "2026-07-12"
+    },
+    {
+      "name": "O Globo",
+      "count": 1,
+      "firstSeen": "2026-07-07"
+    },
+    {
+      "name": "Estadão",
+      "count": 1,
+      "firstSeen": "2026-07-08"
+    },
+    {
+      "name": "Portal Manaós",
+      "count": 1,
+      "firstSeen": "2026-07-09"
+    },
+    {
+      "name": "Brasil 247",
+      "count": 1,
+      "firstSeen": "2026-07-09"
+    },
+    {
+      "name": "O Tempo",
+      "count": 1,
+      "firstSeen": "2026-07-09"
+    },
+    {
+      "name": "BBC",
+      "count": 1,
+      "firstSeen": "2026-07-11"
+    },
+    {
+      "name": "Exame",
+      "count": 1,
+      "firstSeen": "2026-07-11"
+    }
+  ],
+  "themes": [
+    {
+      "id": "reconstrucao",
+      "name": "A reconstrução de Ancelotti",
+      "short": "Reconstrução",
+      "description": "Carlo Ancelotti segue no comando até 2030. A CBF define metas, a comissão técnica se reconecta com a base e cada convocação vira uma peça do novo quebra-cabeça.",
+      "news": 108,
+      "posts": 51,
+      "share": 30.6,
+      "start": "2026-07-05",
+      "end": "2026-11-20",
+      "byMonth": [
+        {
+          "key": "2026-07",
+          "label": "Julho",
+          "news": 22
+        },
+        {
+          "key": "2026-08",
+          "label": "Agosto",
+          "news": 10
+        },
+        {
+          "key": "2026-09",
+          "label": "Setembro",
+          "news": 48
+        },
+        {
+          "key": "2026-10",
+          "label": "Outubro",
+          "news": 16
+        },
+        {
+          "key": "2026-11",
+          "label": "Novembro",
+          "news": 12
+        }
+      ],
+      "topNews": [
+        {
+          "date": "2026-07-28",
+          "title": "Carlo Ancelotti retorna ao Brasil e inicia planejamento para primeiros amistosos após a Copa",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/07/28/carlo-ancelotti-retorna-ao-brasil-e-inicia-planejamento-para-primeiros-amistosos-apos-a-copa.ghtml",
+          "chapter": "2026/07/28",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-07-30",
+          "title": "Ancelotti se reúne com técnicos das seleções de base do Brasil na Granja Comary",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/07/30/ancelotti-se-reune-com-tecnicos-das-selecoes-de-base-do-brasil-na-granja-comary.ghtml",
+          "chapter": "2026/07/30",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-09-09",
+          "title": "Convocação de Ancelotti traz ruptura sem fazer revolução",
+          "source": "ge",
+          "url": "https://ge.globo.com/blogs/blog-do-alliatti/post/2026/09/09/convocacao-de-ancelotti-traz-ruptura-sem-fazer-revolucao.ghtml",
+          "chapter": "2026/09/09",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-10-02",
+          "title": "Brasil inicia ciclo para 2030 com mais de 90% de jogadores com histórico em seleções de base",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/10/01/brasil-inicia-ciclo-para-2030-com-mais-de-90percent-de-jogadores-com-historico-em-selecoes-de-base.ghtml",
+          "chapter": "2026/10/02",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "Integração com Seleção principal acelera impacto imediato em renovação e resultados na Sub-20",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/11/12/integracao-com-selecao-principal-acelera-impacto-imediato-em-renovacao-e-resultados-na-sub-20.ghtml",
+          "chapter": "2026/11/13",
+          "role": "destaque"
+        }
+      ]
+    },
+    {
+      "id": "crise-fifa",
+      "name": "A crise na FIFA",
+      "short": "Crise FIFA",
+      "description": "O caso Infantino: a tentativa de vender ações da Copa, os pedidos de desculpa, a pressão de UEFA, Concacaf e AFC, o boicote europeu e o risco de intimação pelo Congresso dos EUA.",
+      "news": 72,
+      "posts": 35,
+      "share": 20.4,
+      "start": "2026-07-20",
+      "end": "2026-11-17",
+      "byMonth": [
+        {
+          "key": "2026-07",
+          "label": "Julho",
+          "news": 3
+        },
+        {
+          "key": "2026-08",
+          "label": "Agosto",
+          "news": 55
+        },
+        {
+          "key": "2026-09",
+          "label": "Setembro",
+          "news": 7
+        },
+        {
+          "key": "2026-10",
+          "label": "Outubro",
+          "news": 2
+        },
+        {
+          "key": "2026-11",
+          "label": "Novembro",
+          "news": 5
+        }
+      ],
+      "topNews": [
+        {
+          "date": "2026-08-03",
+          "title": "Oposição a Infantino planeja tornar Fifa ingovernável até renúncia, diz jornal",
+          "source": "UOL Esporte",
+          "url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/08/03/oposicao-a-infantino-planeja-criar-competicoes-paralelas-e-tornar-fifa-ingovernavel-diz-jornal.htm",
+          "chapter": "2026/08/03",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-08-05",
+          "title": "Fifa pede desculpas a confederações e engrossa tom contra ataques",
+          "source": "Placar",
+          "url": "https://placar.com.br/copa-do-mundo/fifa-pede-desculpas-a-confederacoes-e-engrossa-tom-contra-ataques?source=mooh&media=tv&content=geral",
+          "chapter": "2026/08/05",
+          "role": "referencia"
+        },
+        {
+          "date": "2026-08-06",
+          "title": "Uefa rejeita desculpas de Infantino e reforça ameaça de boicote à Copa",
+          "source": "Band Esportes",
+          "url": "https://www.band.com.br/esportes/uefa-mantem-ameaca-de-boicote-e-quer-saida-imediata-de-infantino-mesmo-apos-pedido-de-desculpas-202608061327",
+          "chapter": "2026/08/06",
+          "role": "referencia"
+        },
+        {
+          "date": "2026-08-20",
+          "title": "Confederações estudam impeachment para derrubar Infantino na Fifa; entenda",
+          "source": "Band Esportes",
+          "url": "https://www.band.com.br/esportes/confederacoes-estudam-modelo-de-impeachment-para-derrubar-infantino-em-meio-a-crise-na-fifa-202608201706",
+          "chapter": "2026/08/20",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-11-11",
+          "title": "Infantino pode ser intimado pelo Congresso dos EUA em janeiro, diz jornal",
+          "source": "Placar",
+          "url": "https://placar.com.br/placar/infantino-pode-ser-intimado-pelo-congresso-dos-eua-em-janeiro?source=mooh&media=tv&content=geral",
+          "chapter": "2026/11/11",
+          "role": "destaque"
+        }
+      ]
+    },
+    {
+      "id": "mercado",
+      "name": "O mercado e os clubes",
+      "short": "Mercado",
+      "description": "Onde os convocáveis jogam e o que se passa fora da Seleção: Real Madrid, Chelsea, Arsenal, Liverpool, PSG, Juventus, Palmeiras. Transferências, lesões, suspensões e a temporada dos clubes.",
+      "news": 63,
+      "posts": 35,
+      "share": 17.8,
+      "start": "2026-08-03",
+      "end": "2026-11-29",
+      "byMonth": [
+        {
+          "key": "2026-08",
+          "label": "Agosto",
+          "news": 38
+        },
+        {
+          "key": "2026-09",
+          "label": "Setembro",
+          "news": 2
+        },
+        {
+          "key": "2026-10",
+          "label": "Outubro",
+          "news": 13
+        },
+        {
+          "key": "2026-11",
+          "label": "Novembro",
+          "news": 10
+        }
+      ],
+      "topNews": [
+        {
+          "date": "2026-08-05",
+          "title": "Real Madrid muda postura, aumenta proposta e clareia cenário por renovação com Vini Jr",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-espanhol/noticia/2026/08/05/real-madrid-muda-postura-aumenta-proposta-e-clareia-cenario-por-renovacao-com-vini-ate-2031.ghtml",
+          "chapter": "2026/08/05",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-08-06",
+          "title": "‘Se queda’: Vinicius Junior renova com o Real Madrid",
+          "source": "Placar",
+          "url": "https://placar.com.br/mercado-da-bola/se-queda-vinicius-junior-renova-com-o-real-madrid?source=mooh&media=tv&content=geral",
+          "chapter": "2026/08/06",
+          "role": "referencia"
+        },
+        {
+          "date": "2026-08-10",
+          "title": "A pedido de Mourinho, Real Madrid deseja manter Endrick e afasta possível transferência",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/08/10/a-pedido-de-mourinho-real-madrid-deseja-manter-endrick-e-afasta-possivel-transferencia.ghtml",
+          "chapter": "2026/08/10",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-10-09",
+          "title": "Endrick aceita empréstimo ao Milan em janeiro, diz jornal",
+          "source": "Placar",
+          "url": "https://placar.com.br/futebol-europeu/endrick-aceita-emprestimo-ao-milan-em-janeiro-diz-jornal?source=mooh&media=tv&content=geral",
+          "chapter": "2026/10/09",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Mbappé dá troféu de melhor do jogo a Vini Jr. e lidera abraço coletivo no brasileiro; veja",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/11/24/mbappe-da-trofeu-de-melhor-do-jogo-a-vini-jr-e-lidera-abraco-coletivo-no-brasileiro.ghtml",
+          "chapter": "2026/11/25",
+          "role": "referencia"
+        }
+      ]
+    },
+    {
+      "id": "nova-geracao",
+      "name": "A nova geração",
+      "short": "Nova geração",
+      "description": "Endrick, Vini Jr., Estêvão, Rayan, Bontempo, Jair, Alisson Santana, Jonathan Jesus. A lista de quem pode carregar a Seleção até 2030 — e as dúvidas sobre quem realmente vai.",
+      "news": 46,
+      "posts": 34,
+      "share": 13.0,
+      "start": "2026-08-03",
+      "end": "2026-11-28",
+      "byMonth": [
+        {
+          "key": "2026-08",
+          "label": "Agosto",
+          "news": 19
+        },
+        {
+          "key": "2026-09",
+          "label": "Setembro",
+          "news": 16
+        },
+        {
+          "key": "2026-10",
+          "label": "Outubro",
+          "news": 3
+        },
+        {
+          "key": "2026-11",
+          "label": "Novembro",
+          "news": 8
+        }
+      ],
+      "topNews": [
+        {
+          "date": "2026-09-22",
+          "title": "Jair exalta aprendizado com Marquinhos e Gabriel Magalhães: ‘Oportunidade única’",
+          "source": "Placar",
+          "url": "https://placar.com.br/selecao-brasileira/jair-exalta-aprendizado-com-marquinhos-e-gabriel-magalhaes-oportunidade-unica?source=mooh&media=tv&content=geral",
+          "chapter": "2026/09/22",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-09-23",
+          "title": "Bontempo revela expectativas após primeira convocação à seleção",
+          "source": "Placar",
+          "url": "https://placar.com.br/selecao-brasileira/bontempo-revela-expectativas-apos-primeira-convocacao-a-selecao?source=mooh&media=tv&content=geral",
+          "chapter": "2026/09/23",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-09-24",
+          "title": "Raphinha assume camisa 10 da Seleção e Endrick veste a 9 em amistosos; veja numeração",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/09/24/raphinha-assume-camisa-10-da-selecao-e-endrick-veste-a-9-em-amistosos-veja-numeracao.ghtml",
+          "chapter": "2026/09/24",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-10-06",
+          "title": "Golden Boy 2026 tem Rayan, Endrick e Estêvão como finalistas",
+          "source": "Placar",
+          "url": "https://placar.com.br/futebol-europeu/golden-boy-2026-tem-rayan-endrick-e-estevao-como-finalistas?source=mooh&media=tv&content=geral",
+          "chapter": "2026/10/06",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-10-31",
+          "title": "Convocado para a Seleção, Alisson Santana faz dois golaços em vitória do Shakhtar; veja vídeo",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/10/30/convocado-para-a-selecao-alisson-santana-faz-dois-golacos-em-vitoria-do-shakhtar-veja-video.ghtml",
+          "chapter": "2026/10/31",
+          "role": "destaque"
+        }
+      ]
+    },
+    {
+      "id": "fim-de-ciclo",
+      "name": "O fim de um ciclo",
+      "short": "Fim de ciclo",
+      "description": "A eliminação para a Noruega nas oitavas, a pior campanha desde 1990, o adeus de Neymar e a final entre Espanha e Argentina. O ponto de partida de tudo o que veio depois.",
+      "news": 32,
+      "posts": 20,
+      "share": 9.1,
+      "start": "2026-07-05",
+      "end": "2026-10-27",
+      "byMonth": [
+        {
+          "key": "2026-07",
+          "label": "Julho",
+          "news": 22
+        },
+        {
+          "key": "2026-08",
+          "label": "Agosto",
+          "news": 4
+        },
+        {
+          "key": "2026-09",
+          "label": "Setembro",
+          "news": 4
+        },
+        {
+          "key": "2026-10",
+          "label": "Outubro",
+          "news": 2
+        }
+      ],
+      "topNews": [
+        {
+          "date": "2026-07-05",
+          "title": "Neymar indica fim de ciclo na Seleção: \"Agora acabou\"",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/copa-do-mundo/noticia/2026/07/05/neymar-fala-apos-eliminacao-do-brasil-tentei-tentei-agora-acabou.ghtml",
+          "chapter": "2026/07/05",
+          "role": "referencia"
+        },
+        {
+          "date": "2026-07-06",
+          "title": "Análise: plano de Ancelotti falha, e mudanças pioram Seleção em eliminação da Copa",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/copa-do-mundo/noticia/2026/07/06/analise-plano-de-ancelotti-falha-e-mudancas-pioram-selecao-em-eliminacao-da-copa.ghtml",
+          "chapter": "2026/07/06",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-07-17",
+          "title": "Camisa usada por Pelé na final da Copa de 1958 é vendida por R$ 26,7 milhões em leilão",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/copa-do-mundo/noticia/2026/07/17/camisa-usada-por-pele-na-final-da-copa-de-1958-e-vendida-por-r-267-milhoes-em-leilao.ghtml",
+          "chapter": "2026/07/17",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-07-27",
+          "title": "Gol de Cabo Verde contra a Argentina é anunciado pela Fifa como o mais bonito da Copa",
+          "source": "UOL Esporte",
+          "url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/07/27/gol-de-cabo-verde-contra-a-argentina-e-anunciado-pela-fifa-como-o-mais-bonito-da-copa.htm",
+          "chapter": "2026/07/27",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-07-20",
+          "title": "Copa do Mundo 2026 foi a Copa dos protagonistas? Checamos",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/copa-do-mundo/noticia/2026/07/20/copa-do-mundo-2026-foi-a-copa-dos-protagonistas-checamos.ghtml",
+          "chapter": "2026/07/20",
+          "role": "destaque"
+        }
+      ]
+    },
+    {
+      "id": "campo",
+      "name": "O campo e os resultados",
+      "short": "Campo",
+      "description": "Austrália, Índia, Japão, Singapura. Os amistosos do novo ciclo, os placares, as escalações e o efeito de cada resultado no ranking da FIFA.",
+      "news": 30,
+      "posts": 23,
+      "share": 8.5,
+      "start": "2026-07-13",
+      "end": "2026-11-19",
+      "byMonth": [
+        {
+          "key": "2026-07",
+          "label": "Julho",
+          "news": 4
+        },
+        {
+          "key": "2026-08",
+          "label": "Agosto",
+          "news": 1
+        },
+        {
+          "key": "2026-09",
+          "label": "Setembro",
+          "news": 13
+        },
+        {
+          "key": "2026-10",
+          "label": "Outubro",
+          "news": 5
+        },
+        {
+          "key": "2026-11",
+          "label": "Novembro",
+          "news": 7
+        }
+      ],
+      "topNews": [
+        {
+          "date": "2026-09-25",
+          "title": "Ancelotti pede calma aos brasileiros após empate: ‘Torcedor tem que ser paciente’",
+          "source": "Placar",
+          "url": "https://placar.com.br/selecao-brasileira/ancelotti-pede-calma-aos-brasileiros-apos-empate-torcedor-tem-que-ser-paciente?source=mooh&media=tv&content=geral",
+          "chapter": "2026/09/25",
+          "role": "referencia"
+        },
+        {
+          "date": "2026-09-30",
+          "title": "Brasil vence Austrália em amistoso de muitos gols",
+          "source": "Placar",
+          "url": "https://placar.com.br/placar/brasil-vence-australia-em-amistoso-de-muitos-gols?source=mooh&media=tv&content=geral",
+          "chapter": "2026/09/30",
+          "role": "referencia"
+        },
+        {
+          "date": "2026-10-03",
+          "title": "Com testes e estreias, Brasil domina a Índia e goleia em amistoso",
+          "source": "Placar",
+          "url": "https://placar.com.br/selecao-brasileira/com-testes-e-estreias-brasil-domina-a-india-e-goleia-em-amistoso?source=mooh&media=tv&content=geral",
+          "chapter": "2026/10/03",
+          "role": "referencia"
+        },
+        {
+          "date": "2026-11-15",
+          "title": "Vini Jr. marca duas vezes, mas não evita derrota do Brasil para o Japão em jogo marcado por confusão no fim e expulsão de Ancelotti",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/selecao-brasileira/jogo/14-11-2026/japao-brasil.ghtml",
+          "chapter": "2026/11/15",
+          "role": "destaque"
+        },
+        {
+          "date": "2026-11-19",
+          "title": "A goleada da Seleção Brasileira não mostrou evolução tática significativa",
+          "source": "ge",
+          "url": "https://ge.globo.com/blogs/completando-a-jogada/post/2026/11/18/a-goleada-da-selecao-brasileira-nao-mostrou-evolucao-tatica-significativa.ghtml",
+          "chapter": "2026/11/19",
+          "role": "destaque"
+        }
+      ]
+    }
+  ],
+  "rankings": {
+    "people": [
+      {
+        "name": "Carlo Ancelotti",
+        "count": 99,
+        "firstSeen": "2026-07-05",
+        "days": 43
+      },
+      {
+        "name": "Vinícius Júnior",
+        "count": 69,
+        "firstSeen": "2026-07-11",
+        "days": 43
+      },
+      {
+        "name": "Endrick",
+        "count": 58,
+        "firstSeen": "2026-07-09",
+        "days": 31
+      },
+      {
+        "name": "Gianni Infantino",
+        "count": 52,
+        "firstSeen": "2026-08-03",
+        "days": 24
+      },
+      {
+        "name": "José Mourinho",
+        "count": 26,
+        "firstSeen": "2026-08-05",
+        "days": 21
+      },
+      {
+        "name": "Estêvão",
+        "count": 24,
+        "firstSeen": "2026-07-11",
+        "days": 13
+      },
+      {
+        "name": "Raphinha",
+        "count": 21,
+        "firstSeen": "2026-07-29",
+        "days": 12
+      },
+      {
+        "name": "Rayan",
+        "count": 21,
+        "firstSeen": "2026-07-29",
+        "days": 15
+      },
+      {
+        "name": "Bruno Guimarães",
+        "count": 17,
+        "firstSeen": "2026-07-29",
+        "days": 12
+      },
+      {
+        "name": "Bontempo",
+        "count": 15,
+        "firstSeen": "2026-09-09",
+        "days": 10
+      },
+      {
+        "name": "Danilo",
+        "count": 13,
+        "firstSeen": "2026-07-07",
+        "days": 9
+      },
+      {
+        "name": "Gabriel Magalhães",
+        "count": 13,
+        "firstSeen": "2026-08-05",
+        "days": 10
+      }
+    ],
+    "clubs": [
+      {
+        "name": "Real Madrid",
+        "count": 68,
+        "firstSeen": "2026-08-03",
+        "days": 36
+      },
+      {
+        "name": "Roma",
+        "count": 15,
+        "firstSeen": "2026-08-03",
+        "days": 8
+      },
+      {
+        "name": "Arsenal",
+        "count": 14,
+        "firstSeen": "2026-08-03",
+        "days": 9
+      },
+      {
+        "name": "Barcelona",
+        "count": 14,
+        "firstSeen": "2026-08-25",
+        "days": 10
+      },
+      {
+        "name": "Chelsea",
+        "count": 10,
+        "firstSeen": "2026-08-24",
+        "days": 8
+      },
+      {
+        "name": "Corinthians",
+        "count": 10,
+        "firstSeen": "2026-08-29",
+        "days": 6
+      },
+      {
+        "name": "Liverpool",
+        "count": 9,
+        "firstSeen": "2026-08-06",
+        "days": 8
+      },
+      {
+        "name": "Palmeiras",
+        "count": 8,
+        "firstSeen": "2026-08-10",
+        "days": 6
+      }
+    ],
+    "competitions": [
+      {
+        "name": "Champions League",
+        "count": 14,
+        "firstSeen": "2026-08-06",
+        "days": 12
+      },
+      {
+        "name": "Copa do Mundo 2026",
+        "count": 13,
+        "firstSeen": "2026-07-05",
+        "days": 10
+      },
+      {
+        "name": "Eliminatórias",
+        "count": 6,
+        "firstSeen": "2026-07-07",
+        "days": 6
+      },
+      {
+        "name": "Premier League",
+        "count": 6,
+        "firstSeen": "2026-08-19",
+        "days": 6
+      },
+      {
+        "name": "Copa do Mundo 2030",
+        "count": 5,
+        "firstSeen": "2026-07-08",
+        "days": 5
+      },
+      {
+        "name": "Copa América",
+        "count": 5,
+        "firstSeen": "2026-07-14",
+        "days": 5
+      },
+      {
+        "name": "Sul-Americano Sub-20",
+        "count": 5,
+        "firstSeen": "2026-08-07",
+        "days": 5
+      },
+      {
+        "name": "La Liga",
+        "count": 4,
+        "firstSeen": "2026-09-22",
+        "days": 3
+      }
+    ]
+  },
+  "records": {
+    "busiest": {
+      "date": "2026-09-24",
+      "news": 14,
+      "title": "CBF divulga convocados e numeração da Seleção para amistosos de Ancelotti",
+      "chapter": "2026/09/24"
+    },
+    "longest": {
+      "date": "2026-09-12",
+      "words": 240,
+      "title": "FIFA nega decisão sobre palco da final da Copa 2030 em Marrocos",
+      "chapter": "2026/09/12"
+    },
+    "longestStreak": {
+      "start": "2026-07-05",
+      "end": "2026-07-20",
+      "days": 16
+    },
+    "longestGap": {
+      "after": "2026-08-29",
+      "before": "2026-09-08",
+      "days": 9
+    },
+    "gaps": [
+      {
+        "after": "2026-08-29",
+        "before": "2026-09-08",
+        "days": 9
+      },
+      {
+        "after": "2026-10-20",
+        "before": "2026-10-25",
+        "days": 4
+      },
+      {
+        "after": "2026-07-30",
+        "before": "2026-08-03",
+        "days": 3
+      },
+      {
+        "after": "2026-09-12",
+        "before": "2026-09-16",
+        "days": 3
+      },
+      {
+        "after": "2026-09-16",
+        "before": "2026-09-20",
+        "days": 3
+      },
+      {
+        "after": "2026-07-24",
+        "before": "2026-07-27",
+        "days": 2
+      },
+      {
+        "after": "2026-10-03",
+        "before": "2026-10-06",
+        "days": 2
+      },
+      {
+        "after": "2026-10-11",
+        "before": "2026-10-14",
+        "days": 2
+      },
+      {
+        "after": "2026-10-17",
+        "before": "2026-10-20",
+        "days": 2
+      },
+      {
+        "after": "2026-10-27",
+        "before": "2026-10-30",
+        "days": 2
+      },
+      {
+        "after": "2026-10-31",
+        "before": "2026-11-03",
+        "days": 2
+      },
+      {
+        "after": "2026-11-07",
+        "before": "2026-11-10",
+        "days": 2
+      },
+      {
+        "after": "2026-11-22",
+        "before": "2026-11-25",
+        "days": 2
+      },
+      {
+        "after": "2026-11-25",
+        "before": "2026-11-28",
+        "days": 2
+      },
+      {
+        "after": "2026-07-20",
+        "before": "2026-07-22",
+        "days": 1
+      },
+      {
+        "after": "2026-08-15",
+        "before": "2026-08-17",
+        "days": 1
+      },
+      {
+        "after": "2026-08-25",
+        "before": "2026-08-27",
+        "days": 1
+      },
+      {
+        "after": "2026-09-27",
+        "before": "2026-09-29",
+        "days": 1
+      },
+      {
+        "after": "2026-10-06",
+        "before": "2026-10-08",
+        "days": 1
+      },
+      {
+        "after": "2026-10-14",
+        "before": "2026-10-16",
+        "days": 1
+      },
+      {
+        "after": "2026-10-25",
+        "before": "2026-10-27",
+        "days": 1
+      },
+      {
+        "after": "2026-11-17",
+        "before": "2026-11-19",
+        "days": 1
+      }
+    ]
+  },
+  "highlights": [
+    {
+      "date": "2026-07-05",
+      "kicker": "O dia zero",
+      "reason": "Brasil é eliminado pela Noruega nas oitavas e encerra a pior campanha desde 1990.",
+      "title": "O dia em que o ciclo terminou — e outro começou",
+      "subtitle": "Seleção Brasileira é eliminada pela Noruega nas oitavas e encerra sua pior campanha em Copas desde 1990",
+      "chapter": "2026/07/05",
+      "news": 5
+    },
+    {
+      "date": "2026-07-19",
+      "kicker": "A final sem o Brasil",
+      "reason": "Espanha e Argentina decidem a Copa do Mundo 2026 na prorrogação.",
+      "title": "Espanha x Argentina",
+      "subtitle": "Final da Copa 2026 vai para prorrogação após empate em 0 a 0",
+      "chapter": "2026/07/19",
+      "news": 4
+    },
+    {
+      "date": "2026-08-05",
+      "kicker": "FIFA recua",
+      "reason": "Entidade desiste de criar empresa para vender ações da Copa e pede desculpas.",
+      "title": "Fifa pede desculpas",
+      "subtitle": "Fifa desiste de criar empresa para vender ações da Copa do Mundo e pede desculpas às confederações",
+      "chapter": "2026/08/05",
+      "news": 11
+    },
+    {
+      "date": "2026-08-11",
+      "kicker": "Pressão máxima",
+      "reason": "UEFA, Concacaf e AFC pressionam pela renúncia de Gianni Infantino.",
+      "title": "Crise na FIFA",
+      "subtitle": "Uefa, Concacaf e AFC pressionam por renúncia de Gianni Infantino",
+      "chapter": "2026/08/11",
+      "news": 5
+    },
+    {
+      "date": "2026-09-09",
+      "kicker": "Primeira lista",
+      "reason": "Ancelotti convoca 26 jogadores: nove veteranos da Copa e 17 novidades.",
+      "title": "Ancelotti divulga 26 convocados para amistosos contra Austrália e Índia",
+      "subtitle": "Nove veteranos da Copa 2026, 17 novidades; Alisson fica de fora, mas tem portas abertas; Mauro Júnior estreia como lateral.",
+      "chapter": "2026/09/09",
+      "news": 11
+    },
+    {
+      "date": "2026-09-25",
+      "kicker": "Estreia do novo ciclo",
+      "reason": "Brasil empata em 1 a 1 com a Austrália no primeiro jogo de Ancelotti.",
+      "title": "Brasil empata 1‑1 com a Austrália no primeiro teste de Ancelotti",
+      "subtitle": "Primeiro amistoso de Carlo Ancelotti destaca Rayan, estreia de Estêvão e promete ajustes rumo à Copa 2030",
+      "chapter": "2026/09/25",
+      "news": 10
+    },
+    {
+      "date": "2026-09-30",
+      "kicker": "Primeira vitória",
+      "reason": "Brasil vence a Austrália por 4 a 2, com dois pênaltis de Vini Jr.",
+      "title": "Brasil vence Austrália por 4 a 2 em amistoso vibrante",
+      "subtitle": "Ancelotti testa 4‑3‑4, Vini Jr. converte dois pênaltis e destaca futuro da seleção rumo à Copa 2030",
+      "chapter": "2026/09/30",
+      "news": 11
+    },
+    {
+      "date": "2026-10-30",
+      "kicker": "Última lista do ano",
+      "reason": "Ancelotti convoca 26 atletas para os amistosos contra Japão e Singapura.",
+      "title": "Ancelotti convoca 26 atletas para amistosos contra Japão e Singapura",
+      "subtitle": "Lista oficial inclui jovens como Endrick e Estêvão; Allan estreia; Gabigol fica de fora",
+      "chapter": "2026/10/30",
+      "news": 5
+    },
+    {
+      "date": "2026-11-15",
+      "kicker": "O tropeço",
+      "reason": "Brasil perde para o Japão por 3 a 2 em Singapura e cai no ranking da FIFA.",
+      "title": "Brasil perde para o Japão e escorrega no ranking FIFA",
+      "subtitle": "Seleção comandada por Ancelotti sofre derrota por 3 a 2 em amistoso em Singapura, caindo na classificação mundial",
+      "chapter": "2026/11/15",
+      "news": 2
+    },
+    {
+      "date": "2026-11-19",
+      "kicker": "A goleada",
+      "reason": "Brasil vence Singapura por 7 a 0, mas o adversário fraco deixa dúvidas.",
+      "title": "Brasil goleia Singapura por 7 a 0, mas tática deixa dúvidas",
+      "subtitle": "Seleção vence 7 a 0 em amistoso, mas adversário fraco impede avaliação clara da nova formação de Rayan",
+      "chapter": "2026/11/19",
+      "news": 1
+    },
+    {
+      "date": "2026-11-28",
+      "kicker": "Olhos na base",
+      "reason": "CBF intensifica o monitoramento de Sub-15, Sub-17 e Sub-20 rumo a 2030.",
+      "title": "CBF intensifica monitoramento da base rumo à Copa 2030",
+      "subtitle": "Comissão técnica de Ancelotti acompanha jovens talentos das categorias Sub‑15, Sub‑17 e Sub‑20",
+      "chapter": "2026/11/28",
+      "news": 1
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-07-05",
+      "news": 5,
+      "words": 100,
+      "title": "O dia em que o ciclo terminou — e outro começou",
+      "chapter": "2026/07/05"
+    },
+    {
+      "date": "2026-07-06",
+      "news": 3,
+      "words": 114,
+      "title": "O dia seguinte — projeções para 2030",
+      "chapter": "2026/07/06"
+    },
+    {
+      "date": "2026-07-07",
+      "news": 4,
+      "words": 157,
+      "title": "O voo de volta — Ancelotti no Canadá e o calendário do novo ciclo",
+      "chapter": "2026/07/07"
+    },
+    {
+      "date": "2026-07-08",
+      "news": 2,
+      "words": 157,
+      "title": "O desembarque — Danilo solo e o recomeço da Seleção",
+      "chapter": "2026/07/08"
+    },
+    {
+      "date": "2026-07-09",
+      "news": 3,
+      "words": 150,
+      "title": "A crise nos bastidores e a psicologia da derrota",
+      "chapter": "2026/07/09"
+    },
+    {
+      "date": "2026-07-10",
+      "news": 2,
+      "words": 151,
+      "title": "Sete caras novas — o futuro da Seleção começa a ganhar forma",
+      "chapter": "2026/07/10"
+    },
+    {
+      "date": "2026-07-11",
+      "news": 2,
+      "words": 73,
+      "title": "Quem vai liderar o novo ciclo",
+      "chapter": "2026/07/11"
+    },
+    {
+      "date": "2026-07-12",
+      "news": 2,
+      "words": 71,
+      "title": "Promessas e planejamento",
+      "chapter": "2026/07/12"
+    },
+    {
+      "date": "2026-07-13",
+      "news": 2,
+      "words": 169,
+      "title": "O calendário do recomeço e a falta de identidade",
+      "chapter": "2026/07/13"
+    },
+    {
+      "date": "2026-07-14",
+      "news": 1,
+      "words": 175,
+      "title": "Brasil se prepara para a Copa do Mundo de 2030",
+      "chapter": "2026/07/14"
+    },
+    {
+      "date": "2026-07-15",
+      "news": 1,
+      "words": 135,
+      "title": "CBF Define Objetivos da Seleção até 2030 e Discute Novas Regras da Copa do Mundo",
+      "chapter": "2026/07/15"
+    },
+    {
+      "date": "2026-07-16",
+      "news": 2,
+      "words": 135,
+      "title": "Argentina na final",
+      "chapter": "2026/07/16"
+    },
+    {
+      "date": "2026-07-17",
+      "news": 1,
+      "words": 165,
+      "title": "Camisa de Pelé",
+      "chapter": "2026/07/17"
+    },
+    {
+      "date": "2026-07-18",
+      "news": 4,
+      "words": 138,
+      "title": "Rodri Brilha",
+      "chapter": "2026/07/18"
+    },
+    {
+      "date": "2026-07-19",
+      "news": 4,
+      "words": 149,
+      "title": "Espanha x Argentina",
+      "chapter": "2026/07/19"
+    },
+    {
+      "date": "2026-07-20",
+      "news": 3,
+      "words": 187,
+      "title": "Fifa Investiga",
+      "chapter": "2026/07/20"
+    },
+    {
+      "date": "2026-07-22",
+      "news": 0,
+      "words": 0,
+      "title": "FIFA Muda Regras",
+      "chapter": "2026/07/22"
+    },
+    {
+      "date": "2026-07-23",
+      "news": 1,
+      "words": 163,
+      "title": "Copa do Mundo",
+      "chapter": "2026/07/23"
+    },
+    {
+      "date": "2026-07-24",
+      "news": 1,
+      "words": 124,
+      "title": "CBF negocia amistoso na Índia",
+      "chapter": "2026/07/24"
+    },
+    {
+      "date": "2026-07-27",
+      "news": 1,
+      "words": 57,
+      "title": "Gol de Cabo Verde contra a Argentina é eleito o mais bonito da Copa",
+      "chapter": "2026/07/27"
+    },
+    {
+      "date": "2026-07-28",
+      "news": 4,
+      "words": 234,
+      "title": "Boicote?",
+      "chapter": "2026/07/28"
+    },
+    {
+      "date": "2026-07-29",
+      "news": 3,
+      "words": 132,
+      "title": "Ancelotti",
+      "chapter": "2026/07/29"
+    },
+    {
+      "date": "2026-07-30",
+      "news": 1,
+      "words": 116,
+      "title": "Ancelotti",
+      "chapter": "2026/07/30"
+    },
+    {
+      "date": "2026-08-03",
+      "news": 12,
+      "words": 133,
+      "title": "FIFA em crise",
+      "chapter": "2026/08/03"
+    },
+    {
+      "date": "2026-08-04",
+      "news": 11,
+      "words": 134,
+      "title": "Infantino",
+      "chapter": "2026/08/04"
+    },
+    {
+      "date": "2026-08-05",
+      "news": 11,
+      "words": 166,
+      "title": "Fifa pede desculpas",
+      "chapter": "2026/08/05"
+    },
+    {
+      "date": "2026-08-06",
+      "news": 10,
+      "words": 175,
+      "title": "FIFA em Crise",
+      "chapter": "2026/08/06"
+    },
+    {
+      "date": "2026-08-07",
+      "news": 11,
+      "words": 219,
+      "title": "FIFA em crise",
+      "chapter": "2026/08/07"
+    },
+    {
+      "date": "2026-08-08",
+      "news": 9,
+      "words": 178,
+      "title": "Infantino em crise",
+      "chapter": "2026/08/08"
+    },
+    {
+      "date": "2026-08-09",
+      "news": 7,
+      "words": 196,
+      "title": "Fifa defende mandato de Infantino e reage a pressão",
+      "chapter": "2026/08/09"
+    },
+    {
+      "date": "2026-08-10",
+      "news": 13,
+      "words": 186,
+      "title": "FIFA em crise",
+      "chapter": "2026/08/10"
+    },
+    {
+      "date": "2026-08-11",
+      "news": 5,
+      "words": 131,
+      "title": "Crise na FIFA",
+      "chapter": "2026/08/11"
+    },
+    {
+      "date": "2026-08-12",
+      "news": 2,
+      "words": 124,
+      "title": "FIFA em crise",
+      "chapter": "2026/08/12"
+    },
+    {
+      "date": "2026-08-13",
+      "news": 2,
+      "words": 156,
+      "title": "Infantino Recebe Apoio para Reeleição",
+      "chapter": "2026/08/13"
+    },
+    {
+      "date": "2026-08-14",
+      "news": 1,
+      "words": 82,
+      "title": "FIFA em crise",
+      "chapter": "2026/08/14"
+    },
+    {
+      "date": "2026-08-15",
+      "news": 2,
+      "words": 129,
+      "title": "Endrick ausente no amistivo do Real Madrid",
+      "chapter": "2026/08/15"
+    },
+    {
+      "date": "2026-08-17",
+      "news": 2,
+      "words": 133,
+      "title": "Rodrygo avança na recuperação e mira volta ao campo em setembro",
+      "chapter": "2026/08/17"
+    },
+    {
+      "date": "2026-08-18",
+      "news": 1,
+      "words": 173,
+      "title": "Grécia desponta com nova geração de olho na Copa do Mundo 2030",
+      "chapter": "2026/08/18"
+    },
+    {
+      "date": "2026-08-19",
+      "news": 5,
+      "words": 168,
+      "title": "Liverpool mira Endrick: proposta de 400 milhões de euros",
+      "chapter": "2026/08/19"
+    },
+    {
+      "date": "2026-08-20",
+      "news": 2,
+      "words": 194,
+      "title": "Confederações consideram impeachment de Infantino",
+      "chapter": "2026/08/20"
+    },
+    {
+      "date": "2026-08-21",
+      "news": 1,
+      "words": 158,
+      "title": "Endrick fora da estreia no Real Madrid por lesão muscular",
+      "chapter": "2026/08/21"
+    },
+    {
+      "date": "2026-08-22",
+      "news": 2,
+      "words": 153,
+      "title": "Fabinho reforça Trabzonspor ao lado de Salah",
+      "chapter": "2026/08/22"
+    },
+    {
+      "date": "2026-08-23",
+      "news": 1,
+      "words": 130,
+      "title": "Marcelo: a trajetória que marcou a Seleção",
+      "chapter": "2026/08/23"
+    },
+    {
+      "date": "2026-08-24",
+      "news": 3,
+      "words": 219,
+      "title": "Infantino anuncia Copa do Mundo Sub‑15 para todos os 211 países",
+      "chapter": "2026/08/24"
+    },
+    {
+      "date": "2026-08-25",
+      "news": 5,
+      "words": 180,
+      "title": "Endrick lesionado; Mourinho descarta venda ao Real",
+      "chapter": "2026/08/25"
+    },
+    {
+      "date": "2026-08-27",
+      "news": 4,
+      "words": 170,
+      "title": "UEFA abandona boicote à FIFA após garantias sobre Copa 2030",
+      "chapter": "2026/08/27"
+    },
+    {
+      "date": "2026-08-28",
+      "news": 1,
+      "words": 169,
+      "title": "UEFA avalia processo criminal contra Gianni Infantino",
+      "chapter": "2026/08/28"
+    },
+    {
+      "date": "2026-08-29",
+      "news": 5,
+      "words": 211,
+      "title": "Ancelotti viaja à Europa para definir nova convocação da Seleção",
+      "chapter": "2026/08/29"
+    },
+    {
+      "date": "2026-09-08",
+      "news": 2,
+      "words": 89,
+      "title": "Ancelotti convoca Seleção para datas FIFA de set/2026",
+      "chapter": "2026/09/08"
+    },
+    {
+      "date": "2026-09-09",
+      "news": 11,
+      "words": 185,
+      "title": "Ancelotti divulga 26 convocados para amistosos contra Austrália e Índia",
+      "chapter": "2026/09/09"
+    },
+    {
+      "date": "2026-09-10",
+      "news": 4,
+      "words": 170,
+      "title": "Ancelotti revela 8 estreantes na nova lista da Seleção",
+      "chapter": "2026/09/10"
+    },
+    {
+      "date": "2026-09-11",
+      "news": 2,
+      "words": 197,
+      "title": "CBF convoca Sub-20; FIFA indefere decisão sobre final da Copa 2030",
+      "chapter": "2026/09/11"
+    },
+    {
+      "date": "2026-09-12",
+      "news": 1,
+      "words": 240,
+      "title": "FIFA nega decisão sobre palco da final da Copa 2030 em Marrocos",
+      "chapter": "2026/09/12"
+    },
+    {
+      "date": "2026-09-16",
+      "news": 2,
+      "words": 144,
+      "title": "Ancelotti convoca Martinelli para a Seleção: reforço oficial",
+      "chapter": "2026/09/16"
+    },
+    {
+      "date": "2026-09-20",
+      "news": 1,
+      "words": 113,
+      "title": "Vanderson substitui Wesley lesionado na Seleção Brasileira",
+      "chapter": "2026/09/20"
+    },
+    {
+      "date": "2026-09-21",
+      "news": 4,
+      "words": 218,
+      "title": "CBF reduz limite de estrangeiros nos clubes a partir de 2027",
+      "chapter": "2026/09/21"
+    },
+    {
+      "date": "2026-09-22",
+      "news": 5,
+      "words": 133,
+      "title": "Jair recebe primeira convocação à Seleção",
+      "chapter": "2026/09/22"
+    },
+    {
+      "date": "2026-09-23",
+      "news": 5,
+      "words": 229,
+      "title": "Bontempo estreia na Seleção: nova esperança para a Copa 2030",
+      "chapter": "2026/09/23"
+    },
+    {
+      "date": "2026-09-24",
+      "news": 14,
+      "words": 197,
+      "title": "CBF divulga convocados e numeração da Seleção para amistosos de Ancelotti",
+      "chapter": "2026/09/24"
+    },
+    {
+      "date": "2026-09-25",
+      "news": 10,
+      "words": 227,
+      "title": "Brasil empata 1‑1 com a Austrália no primeiro teste de Ancelotti",
+      "chapter": "2026/09/25"
+    },
+    {
+      "date": "2026-09-26",
+      "news": 6,
+      "words": 177,
+      "title": "Brasil empata 1 a 1 com a Austrália e Ancelotti destaca jovens talentos",
+      "chapter": "2026/09/26"
+    },
+    {
+      "date": "2026-09-27",
+      "news": 3,
+      "words": 188,
+      "title": "Ancelotti prioriza Estêvão e Endrick na nova Seleção",
+      "chapter": "2026/09/27"
+    },
+    {
+      "date": "2026-09-29",
+      "news": 9,
+      "words": 219,
+      "title": "Brasil estreia contra a Austrália e Ancelotti define futuro da braçadeira",
+      "chapter": "2026/09/29"
+    },
+    {
+      "date": "2026-09-30",
+      "news": 11,
+      "words": 211,
+      "title": "Brasil vence Austrália por 4 a 2 em amistoso vibrante",
+      "chapter": "2026/09/30"
+    },
+    {
+      "date": "2026-10-01",
+      "news": 7,
+      "words": 228,
+      "title": "Seleção abre treinos ao público em Brisbane antes da Índia",
+      "chapter": "2026/10/01"
+    },
+    {
+      "date": "2026-10-02",
+      "news": 3,
+      "words": 187,
+      "title": "Brasil convoca 26 jogadores, 90% com histórico nas bases para 2030",
+      "chapter": "2026/10/02"
+    },
+    {
+      "date": "2026-10-03",
+      "news": 4,
+      "words": 211,
+      "title": "CBF divulga calendário de amistosos de novembro: Brasil enfrenta Japão e Singapura",
+      "chapter": "2026/10/03"
+    },
+    {
+      "date": "2026-10-06",
+      "news": 1,
+      "words": 162,
+      "title": "Endrick e Rayan são finalistas do Golden Boy 2026",
+      "chapter": "2026/10/06"
+    },
+    {
+      "date": "2026-10-08",
+      "news": 1,
+      "words": 103,
+      "title": "FIFA descarta irregularidade de goleiro da RD Congo",
+      "chapter": "2026/10/08"
+    },
+    {
+      "date": "2026-10-09",
+      "news": 1,
+      "words": 155,
+      "title": "Endrick aceita empréstimo ao Milan para 2027",
+      "chapter": "2026/10/09"
+    },
+    {
+      "date": "2026-10-10",
+      "news": 1,
+      "words": 117,
+      "title": "João Pedro volta ao Chelsea e fica à disposição da Seleção",
+      "chapter": "2026/10/10"
+    },
+    {
+      "date": "2026-10-11",
+      "news": 5,
+      "words": 174,
+      "title": "Vinicius Jr. expulso e gol anulado no Real Madrid contra Villarreal",
+      "chapter": "2026/10/11"
+    },
+    {
+      "date": "2026-10-14",
+      "news": 4,
+      "words": 218,
+      "title": "Endrick brilha na Champions, garante vitória do Real Madrid",
+      "chapter": "2026/10/14"
+    },
+    {
+      "date": "2026-10-16",
+      "news": 1,
+      "words": 94,
+      "title": "Ancelotti anuncia última convocação do ano para a Seleção",
+      "chapter": "2026/10/16"
+    },
+    {
+      "date": "2026-10-17",
+      "news": 2,
+      "words": 155,
+      "title": "Mourinho elogia Vinícius Júnior e destaca renovação de contrato",
+      "chapter": "2026/10/17"
+    },
+    {
+      "date": "2026-10-20",
+      "news": 2,
+      "words": 226,
+      "title": "UEFA exige documentos da FIFA em 14 dias",
+      "chapter": "2026/10/20"
+    },
+    {
+      "date": "2026-10-25",
+      "news": 1,
+      "words": 149,
+      "title": "Ederson brilha e Douglas Luiz marca na vitória da Juventus",
+      "chapter": "2026/10/25"
+    },
+    {
+      "date": "2026-10-27",
+      "news": 2,
+      "words": 109,
+      "title": "Vinicius Jr cai para 17º no ranking da Bola de Ouro 2026",
+      "chapter": "2026/10/27"
+    },
+    {
+      "date": "2026-10-30",
+      "news": 5,
+      "words": 171,
+      "title": "Ancelotti convoca 26 atletas para amistosos contra Japão e Singapura",
+      "chapter": "2026/10/30"
+    },
+    {
+      "date": "2026-10-31",
+      "news": 1,
+      "words": 134,
+      "title": "Alisson Santana é convocado e brilha com dois gols pelo Shakhtar",
+      "chapter": "2026/10/31"
+    },
+    {
+      "date": "2026-11-03",
+      "news": 3,
+      "words": 222,
+      "title": "André é convocado para a Seleção Brasileira",
+      "chapter": "2026/11/03"
+    },
+    {
+      "date": "2026-11-04",
+      "news": 1,
+      "words": 190,
+      "title": "Mourinho anuncia fim da suspensão de Vini Jr. e reforça Brasil",
+      "chapter": "2026/11/04"
+    },
+    {
+      "date": "2026-11-05",
+      "news": 1,
+      "words": 119,
+      "title": "Patetuci projeta estreia da Seleção Sub-17 no Mundial",
+      "chapter": "2026/11/05"
+    },
+    {
+      "date": "2026-11-06",
+      "news": 2,
+      "words": 201,
+      "title": "Brasil enfrenta Japão em amistoso decisivo antes da Copa 2030",
+      "chapter": "2026/11/06"
+    },
+    {
+      "date": "2026-11-07",
+      "news": 1,
+      "words": 92,
+      "title": "Mourinho minimiza ausência de Vinícius Júnior",
+      "chapter": "2026/11/07"
+    },
+    {
+      "date": "2026-11-10",
+      "news": 1,
+      "words": 102,
+      "title": "Ancelotti elogia nova geração brasileira e aponta jovens para a Seleção",
+      "chapter": "2026/11/10"
+    },
+    {
+      "date": "2026-11-11",
+      "news": 6,
+      "words": 139,
+      "title": "Infantino pode ser intimado pelo Congresso dos EUA em 2027",
+      "chapter": "2026/11/11"
+    },
+    {
+      "date": "2026-11-12",
+      "news": 1,
+      "words": 93,
+      "title": "Jonathan Jesus recebe primeira convocação à Seleção Brasileira",
+      "chapter": "2026/11/12"
+    },
+    {
+      "date": "2026-11-13",
+      "news": 2,
+      "words": 232,
+      "title": "Integração Sub‑20 acelera renovação da Seleção",
+      "chapter": "2026/11/13"
+    },
+    {
+      "date": "2026-11-14",
+      "news": 6,
+      "words": 129,
+      "title": "Rayan tem edema no tornozelo e pode perder amistoso contra o Japão",
+      "chapter": "2026/11/14"
+    },
+    {
+      "date": "2026-11-15",
+      "news": 2,
+      "words": 177,
+      "title": "Brasil perde para o Japão e escorrega no ranking FIFA",
+      "chapter": "2026/11/15"
+    },
+    {
+      "date": "2026-11-16",
+      "news": 1,
+      "words": 90,
+      "title": "Brasil perde para o Japão apesar de Vini Jr. marcar dois",
+      "chapter": "2026/11/16"
+    },
+    {
+      "date": "2026-11-17",
+      "news": 5,
+      "words": 188,
+      "title": "Brasil estreia contra Singapura com novidades de Ancelotti",
+      "chapter": "2026/11/17"
+    },
+    {
+      "date": "2026-11-19",
+      "news": 1,
+      "words": 156,
+      "title": "Brasil goleia Singapura por 7 a 0, mas tática deixa dúvidas",
+      "chapter": "2026/11/19"
+    },
+    {
+      "date": "2026-11-20",
+      "news": 1,
+      "words": 183,
+      "title": "William Gomes almeja vaga na Seleção: esperança e renovação",
+      "chapter": "2026/11/20"
+    },
+    {
+      "date": "2026-11-21",
+      "news": 1,
+      "words": 125,
+      "title": "João Pedro fora da Seleção por lesão muscular",
+      "chapter": "2026/11/21"
+    },
+    {
+      "date": "2026-11-22",
+      "news": 1,
+      "words": 166,
+      "title": "Vinicius Junior brilha na virada do Real Madrid sobre o Celta",
+      "chapter": "2026/11/22"
+    },
+    {
+      "date": "2026-11-25",
+      "news": 4,
+      "words": 186,
+      "title": "Mbappé entrega troféu a Vinícius Jr após vitória do Real",
+      "chapter": "2026/11/25"
+    },
+    {
+      "date": "2026-11-28",
+      "news": 1,
+      "words": 180,
+      "title": "CBF intensifica monitoramento da base rumo à Copa 2030",
+      "chapter": "2026/11/28"
+    },
+    {
+      "date": "2026-11-29",
+      "news": 1,
+      "words": 79,
+      "title": "Mourinho defende Vini Jr. após vaias em derrota do Real Madrid",
+      "chapter": "2026/11/29"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-07-05",
+      "title": "O dia em que o ciclo terminou — e outro começou",
+      "subtitle": "Seleção Brasileira é eliminada pela Noruega nas oitavas e encerra sua pior campanha em Copas desde 1990",
+      "chapter": "2026/07/05",
+      "news": 5,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-07-06",
+      "title": "O dia seguinte — projeções para 2030",
+      "subtitle": "Entre análises da eliminação e projeções para o futuro, o novo ciclo da Seleção Brasileira começa a ganhar forma",
+      "chapter": "2026/07/06",
+      "news": 3,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-07-07",
+      "title": "O voo de volta — Ancelotti no Canadá e o calendário do novo ciclo",
+      "subtitle": "Seleção se despede dos EUA com apenas um jogador no voo de volta ao Brasil; CBF garante Ancelotti até 2030 e define primeiros amistosos",
+      "chapter": "2026/07/07",
+      "news": 4,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-08",
+      "title": "O desembarque — Danilo solo e o recomeço da Seleção",
+      "subtitle": "Único jogador a desembarcar no Rio, Danilo representa o fim de um ciclo; CBF define primeiros passos da reformulação com Ancelotti",
+      "chapter": "2026/07/08",
+      "news": 2,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-09",
+      "title": "A crise nos bastidores e a psicologia da derrota",
+      "subtitle": "Jogadores pedem estabilidade para Ancelotti à CBF, enquanto 41% dos torcedores dizem não acreditar mais no hexa, aponta pesquisa",
+      "chapter": "2026/07/09",
+      "news": 3,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-10",
+      "title": "Sete caras novas — o futuro da Seleção começa a ganhar forma",
+      "subtitle": "UOL lista candidatos a ocupar vagas no novo ciclo, enquanto a França avança à semifinal da Copa e o planejamento da CBF para 2030 segue em curso",
+      "chapter": "2026/07/10",
+      "news": 2,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-11",
+      "title": "Quem vai liderar o novo ciclo",
+      "subtitle": "BBC News Brasil traça o perfil dos jogadores que devem ser a espinha dorsal da Seleção na caminhada até 2030",
+      "chapter": "2026/07/11",
+      "news": 2,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-12",
+      "title": "Promessas e planejamento",
+      "subtitle": "Seleção Brasileira aposta em jovens promessas ao projetar o novo ciclo para a Copa do Mundo de 2030",
+      "chapter": "2026/07/12",
+      "news": 2,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-13",
+      "title": "O calendário do recomeço e a falta de identidade",
+      "subtitle": "Brasil volta a campo em setembro contra a Austrália, enquanto Caio Ribeiro e Felipe Melo apontam crise de identidade na formação de jogadores",
+      "chapter": "2026/07/13",
+      "news": 2,
+      "theme": "campo"
+    },
+    {
+      "date": "2026-07-14",
+      "title": "Brasil se prepara para a Copa do Mundo de 2030",
+      "subtitle": "Convocação e amistosos marcam início da pré-temporada",
+      "chapter": "2026/07/14",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-15",
+      "title": "CBF Define Objetivos da Seleção até 2030 e Discute Novas Regras da Copa do Mundo",
+      "subtitle": "A CBF estabeleceu metas para a Seleção Brasileira até 2030 e pretende debater a adoção das novas regras da Copa do Mundo com os clubes",
+      "chapter": "2026/07/15",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-16",
+      "title": "Argentina na final",
+      "subtitle": "Argentina vence a Inglaterra e avança à final da Copa do Mundo 2026",
+      "chapter": "2026/07/16",
+      "news": 2,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-07-17",
+      "title": "Camisa de Pelé",
+      "subtitle": "Vendida por R$ 26,7 milhões em leilão",
+      "chapter": "2026/07/17",
+      "news": 1,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-07-18",
+      "title": "Rodri Brilha",
+      "subtitle": "Meio-campista lidera Espanha rumo à final da Copa do Mundo 2026",
+      "chapter": "2026/07/18",
+      "news": 4,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-07-19",
+      "title": "Espanha x Argentina",
+      "subtitle": "Final da Copa 2026 vai para prorrogação após empate em 0 a 0",
+      "chapter": "2026/07/19",
+      "news": 4,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-07-20",
+      "title": "Fifa Investiga",
+      "subtitle": "Fifa abre investigação contra a Argentina após briga na final da Copa do Mundo",
+      "chapter": "2026/07/20",
+      "news": 3,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-07-22",
+      "title": "FIFA Muda Regras",
+      "subtitle": "Copa 2030 terá novas regras e tecnologia de vídeo",
+      "chapter": "2026/07/22",
+      "news": 0,
+      "theme": "outros"
+    },
+    {
+      "date": "2026-07-23",
+      "title": "Copa do Mundo",
+      "subtitle": "Douglas Santos retorna ao Zenit e MLS aproveita o evento",
+      "chapter": "2026/07/23",
+      "news": 1,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-07-24",
+      "title": "CBF negocia amistoso na Índia",
+      "subtitle": "Seleção brasileira pode jogar em Calcutá como preparação para a Copa do Mundo",
+      "chapter": "2026/07/24",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-27",
+      "title": "Gol de Cabo Verde contra a Argentina é eleito o mais bonito da Copa",
+      "subtitle": "Fifa reconhece belo gol de Sidny Cabral na derrota para a Argentina",
+      "chapter": "2026/07/27",
+      "news": 1,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-07-28",
+      "title": "Boicote?",
+      "subtitle": "Países europeus ameaçam boicotar Copa 2030",
+      "chapter": "2026/07/28",
+      "news": 4,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-29",
+      "title": "Ancelotti",
+      "subtitle": "Técnico busca meio-campistas para o próximo ciclo da Seleção",
+      "chapter": "2026/07/29",
+      "news": 3,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-07-30",
+      "title": "Ancelotti",
+      "subtitle": "Técnico se reúne com seleções de base",
+      "chapter": "2026/07/30",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-08-03",
+      "title": "FIFA em crise",
+      "subtitle": "Oposição a Infantino planeja tornar entidade ingovernável",
+      "chapter": "2026/08/03",
+      "news": 12,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-04",
+      "title": "Infantino",
+      "subtitle": "Convoca reunião de emergência na Fifa após crise com a Uefa",
+      "chapter": "2026/08/04",
+      "news": 11,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-05",
+      "title": "Fifa pede desculpas",
+      "subtitle": "Fifa desiste de criar empresa para vender ações da Copa do Mundo e pede desculpas às confederações",
+      "chapter": "2026/08/05",
+      "news": 11,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-06",
+      "title": "FIFA em Crise",
+      "subtitle": "Sindicato pede mudanças e Fifa pede desculpas após escândalo",
+      "chapter": "2026/08/06",
+      "news": 10,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-07",
+      "title": "FIFA em crise",
+      "subtitle": "Fifa pede desculpas e enfrenta críticas de sindicato de jogadores",
+      "chapter": "2026/08/07",
+      "news": 11,
+      "theme": "nova-geracao"
+    },
+    {
+      "date": "2026-08-08",
+      "title": "Infantino em crise",
+      "subtitle": "Presidente da Fifa busca apoio sul-americano após forte desgaste",
+      "chapter": "2026/08/08",
+      "news": 9,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-08-09",
+      "title": "Fifa defende mandato de Infantino e reage a pressão",
+      "subtitle": "Fifa reage a pressão contra Infantino e defende mandato do presidente",
+      "chapter": "2026/08/09",
+      "news": 7,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-08-10",
+      "title": "FIFA em crise",
+      "subtitle": "Confederações criticam liderança da Fifa e pedem renúncia de Gianni Infantino",
+      "chapter": "2026/08/10",
+      "news": 13,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-08-11",
+      "title": "Crise na FIFA",
+      "subtitle": "Uefa, Concacaf e AFC pressionam por renúncia de Gianni Infantino",
+      "chapter": "2026/08/11",
+      "news": 5,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-12",
+      "title": "FIFA em crise",
+      "subtitle": "Infantino planeja mudar Conmebol por votos",
+      "chapter": "2026/08/12",
+      "news": 2,
+      "theme": "nova-geracao"
+    },
+    {
+      "date": "2026-08-13",
+      "title": "Infantino Recebe Apoio para Reeleição",
+      "subtitle": "FIFA em Foco",
+      "chapter": "2026/08/13",
+      "news": 2,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-14",
+      "title": "FIFA em crise",
+      "subtitle": "Nova Zelândia retira apoio a Infantino",
+      "chapter": "2026/08/14",
+      "news": 1,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-15",
+      "title": "Endrick ausente no amistivo do Real Madrid",
+      "subtitle": "Atacante brasileiro não é relacionado para a última partida de pré-temporada, gerando dúvidas sobre sua preparação",
+      "chapter": "2026/08/15",
+      "news": 2,
+      "theme": "nova-geracao"
+    },
+    {
+      "date": "2026-08-17",
+      "title": "Rodrygo avança na recuperação e mira volta ao campo em setembro",
+      "subtitle": "Atacante do Real Madrid está em fase avançada de reabilitação e pode ser considerado para a Seleção na campanha rumo à Copa 2030",
+      "chapter": "2026/08/17",
+      "news": 2,
+      "theme": "nova-geracao"
+    },
+    {
+      "date": "2026-08-18",
+      "title": "Grécia desponta com nova geração de olho na Copa do Mundo 2030",
+      "subtitle": "Com jovens promessas emergindo no futebol europeu, a Grécia pode voltar aos maiores palcos e ir longe no Mundial 2030",
+      "chapter": "2026/08/18",
+      "news": 1,
+      "theme": "nova-geracao"
+    },
+    {
+      "date": "2026-08-19",
+      "title": "Liverpool mira Endrick: proposta de 400 milhões de euros",
+      "subtitle": "Clubes da Premier League avaliam ofertas acima de €400 mi para o atacante brasileiro, reforçando seu futuro europeu",
+      "chapter": "2026/08/19",
+      "news": 5,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-20",
+      "title": "Confederações consideram impeachment de Infantino",
+      "subtitle": "Crise na FIFA avança com estudo de processo contra o presidente, enquanto mercado observa futuro de Endrick",
+      "chapter": "2026/08/20",
+      "news": 2,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-21",
+      "title": "Endrick fora da estreia no Real Madrid por lesão muscular",
+      "subtitle": "Atacante convocável da Seleção perde estreia no Real Madrid contra o Espanyol, levantando dúvidas sobre sua disponibilidade para a seleção.",
+      "chapter": "2026/08/21",
+      "news": 1,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-08-22",
+      "title": "Fabinho reforça Trabzonspor ao lado de Salah",
+      "subtitle": "Volante ex‑selecionado mira a Copa 2030, enquanto Vini Jr inicia nova fase no Real Madrid",
+      "chapter": "2026/08/22",
+      "news": 2,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-08-23",
+      "title": "Marcelo: a trajetória que marcou a Seleção",
+      "subtitle": "Placar relembra o lateral que brilhou nas Copas de 2014 e 2018, destacando sua importância e a sensação de injustiça por não ter título",
+      "chapter": "2026/08/23",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-08-24",
+      "title": "Infantino anuncia Copa do Mundo Sub‑15 para todos os 211 países",
+      "subtitle": "Presidente da FIFA propõe torneio global de base, ampliando a participação de federações ao redor do mundo",
+      "chapter": "2026/08/24",
+      "news": 3,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-25",
+      "title": "Endrick lesionado; Mourinho descarta venda ao Real",
+      "subtitle": "Atacante do Real Madrid fica de fora por lesão; técnico garante que não há negociação de transferência",
+      "chapter": "2026/08/25",
+      "news": 5,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-08-27",
+      "title": "UEFA abandona boicote à FIFA após garantias sobre Copa 2030",
+      "subtitle": "UEFA decide não manter protesto depois que FIFA assegurou que não venderá ações da Copa do Mundo 2030",
+      "chapter": "2026/08/27",
+      "news": 4,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-08-28",
+      "title": "UEFA avalia processo criminal contra Gianni Infantino",
+      "subtitle": "UEFA estuda ação judicial contra presidente da FIFA após denúncias de tentativa de venda de cotas da Copa 2030",
+      "chapter": "2026/08/28",
+      "news": 1,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-08-29",
+      "title": "Ancelotti viaja à Europa para definir nova convocação da Seleção",
+      "subtitle": "Técnico observa jogadores na Premier League e Ligue 1; lista deve ser enviada à FIFA até 6 de setembro",
+      "chapter": "2026/08/29",
+      "news": 5,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-08",
+      "title": "Ancelotti convoca Seleção para datas FIFA de set/2026",
+      "subtitle": "Primeira lista pós‑Copa inclui confrontos contra Austrália e Índia nas janelas de setembro e outubro",
+      "chapter": "2026/09/08",
+      "news": 2,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-09",
+      "title": "Ancelotti divulga 26 convocados para amistosos contra Austrália e Índia",
+      "subtitle": "Nove veteranos da Copa 2026, 17 novidades; Alisson fica de fora, mas tem portas abertas; Mauro Júnior estreia como lateral.",
+      "chapter": "2026/09/09",
+      "news": 11,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-10",
+      "title": "Ancelotti revela 8 estreantes na nova lista da Seleção",
+      "subtitle": "Mauro Júnior estreia; Corinthians lidera com três atletas na primeira convocação pós‑Copa",
+      "chapter": "2026/09/10",
+      "news": 4,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-11",
+      "title": "CBF convoca Sub-20; FIFA indefere decisão sobre final da Copa 2030",
+      "subtitle": "Seleção Sub-20 tem 26 convocados para três amistosos na Espanha; FIFA esclarece que ainda não há decisão sobre Casablanca como sede da final da Copa 2030",
+      "chapter": "2026/09/11",
+      "news": 2,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-12",
+      "title": "FIFA nega decisão sobre palco da final da Copa 2030 em Marrocos",
+      "subtitle": "A FIFA esclarece que ainda não há definição oficial para o estádio da final da Copa do Mundo 2030, desmentindo afirmações de Marrocos.",
+      "chapter": "2026/09/12",
+      "news": 1,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-09-16",
+      "title": "Ancelotti convoca Martinelli para a Seleção: reforço oficial",
+      "subtitle": "Volante do Fluminense entra no grupo da CBF, substituindo João Pedro lesionado",
+      "chapter": "2026/09/16",
+      "news": 2,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-09-20",
+      "title": "Vanderson substitui Wesley lesionado na Seleção Brasileira",
+      "subtitle": "CBF anuncia convocação de Vanderson (Monaco) para amistosos contra Austrália e Índia, após afastamento de Wesley por lesão",
+      "chapter": "2026/09/20",
+      "news": 1,
+      "theme": "campo"
+    },
+    {
+      "date": "2026-09-21",
+      "title": "CBF reduz limite de estrangeiros nos clubes a partir de 2027",
+      "subtitle": "Medida visa ampliar vagas para jovens brasileiros e fortalecer a Seleção, reduzindo de 9 para 8 estrangeiros em 2027 e 5 em 2030",
+      "chapter": "2026/09/21",
+      "news": 4,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-22",
+      "title": "Jair recebe primeira convocação à Seleção",
+      "subtitle": "Zagueiro do Nottingham Forest estreia na lista de Ancelotti para os amistosos da Super Data FIFA",
+      "chapter": "2026/09/22",
+      "news": 5,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-23",
+      "title": "Bontempo estreia na Seleção: nova esperança para a Copa 2030",
+      "subtitle": "Jovem meia Bontempo recebe primeira convocação da CBF e projeta papel chave no próximo ciclo rumo à Copa 2030",
+      "chapter": "2026/09/23",
+      "news": 5,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-24",
+      "title": "CBF divulga convocados e numeração da Seleção para amistosos de Ancelotti",
+      "subtitle": "Ancelotti inicia novo ciclo, Raphinha veste a camisa 10 e Endrick a 9; amistoso contra Austrália marca a estreia",
+      "chapter": "2026/09/24",
+      "news": 14,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-25",
+      "title": "Brasil empata 1‑1 com a Austrália no primeiro teste de Ancelotti",
+      "subtitle": "Primeiro amistoso de Carlo Ancelotti destaca Rayan, estreia de Estêvão e promete ajustes rumo à Copa 2030",
+      "chapter": "2026/09/25",
+      "news": 10,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-26",
+      "title": "Brasil empata 1 a 1 com a Austrália e Ancelotti destaca jovens talentos",
+      "subtitle": "Rayan garante o empate, enquanto técnico elogia Estêvão e Endrick e promete ajustes táticos",
+      "chapter": "2026/09/26",
+      "news": 6,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-27",
+      "title": "Ancelotti prioriza Estêvão e Endrick na nova Seleção",
+      "subtitle": "Treinador destaca jovens como pilares da equipe, apesar de elogiar Rayan após vitória contra Austrália",
+      "chapter": "2026/09/27",
+      "news": 3,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "Brasil estreia contra a Austrália e Ancelotti define futuro da braçadeira",
+      "subtitle": "Amistoso em Brisbane marca a última data FIFA antes da Copa 2030; Raphinha e Bruno Guimarães disputam a capitania",
+      "chapter": "2026/09/29",
+      "news": 9,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "Brasil vence Austrália por 4 a 2 em amistoso vibrante",
+      "subtitle": "Ancelotti testa 4‑3‑4, Vini Jr. converte dois pênaltis e destaca futuro da seleção rumo à Copa 2030",
+      "chapter": "2026/09/30",
+      "news": 11,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "Seleção abre treinos ao público em Brisbane antes da Índia",
+      "subtitle": "Ancelotti comanda trabalho com Bontempo, Endrick e Vini Jr.; Raphinha fica de fora por lesão",
+      "chapter": "2026/10/01",
+      "news": 7,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-10-02",
+      "title": "Brasil convoca 26 jogadores, 90% com histórico nas bases para 2030",
+      "subtitle": "Ancelotti enfatiza integração entre categorias de base e a seleção principal rumo à Copa 2030",
+      "chapter": "2026/10/02",
+      "news": 3,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "CBF divulga calendário de amistosos de novembro: Brasil enfrenta Japão e Singapura",
+      "subtitle": "Jogos marcados para 14 e 17 de novembro, com técnico Ancelotti indicando mudanças na próxima convocação",
+      "chapter": "2026/10/03",
+      "news": 4,
+      "theme": "campo"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "Endrick e Rayan são finalistas do Golden Boy 2026",
+      "subtitle": "Jovens brasileiros brilham na premiação europeia que destaca os melhores sub‑21 do continente",
+      "chapter": "2026/10/06",
+      "news": 1,
+      "theme": "nova-geracao"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "FIFA descarta irregularidade de goleiro da RD Congo",
+      "subtitle": "Lionel Mpasi está apto para a Copa 2026 após a federação negar denúncias de fraude",
+      "chapter": "2026/10/08",
+      "news": 1,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-10-09",
+      "title": "Endrick aceita empréstimo ao Milan para 2027",
+      "subtitle": "Atacante de 20 anos, pouco usado no Real Madrid, busca mais minutos no futebol italiano",
+      "chapter": "2026/10/09",
+      "news": 1,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-10-10",
+      "title": "João Pedro volta ao Chelsea e fica à disposição da Seleção",
+      "subtitle": "Atacante retoma treinos no Chelsea e volta a ser elegível para convocações da CBF",
+      "chapter": "2026/10/10",
+      "news": 1,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-10-11",
+      "title": "Vinicius Jr. expulso e gol anulado no Real Madrid contra Villarreal",
+      "subtitle": "Jogador tem cartão vermelho por puxar cabelo de Saliba; incidente gera críticas ao comportamento e repercussão na seleção",
+      "chapter": "2026/10/11",
+      "news": 5,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "Endrick brilha na Champions, garante vitória do Real Madrid",
+      "subtitle": "Jogador de 19 anos vira decisivo contra a Roma e tem futuro no Real Madrid assegurado por Mourinho",
+      "chapter": "2026/10/14",
+      "news": 4,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-10-16",
+      "title": "Ancelotti anuncia última convocação do ano para a Seleção",
+      "subtitle": "Lista de jogadores para amistosos contra Japão e Singapura será divulgada em 29/10/2026",
+      "chapter": "2026/10/16",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-10-17",
+      "title": "Mourinho elogia Vinícius Júnior e destaca renovação de contrato",
+      "subtitle": "Treinador elogia atacante após suspensão de quatro jogos na La Liga, reforçando seu papel na Seleção",
+      "chapter": "2026/10/17",
+      "news": 2,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "UEFA exige documentos da FIFA em 14 dias",
+      "subtitle": "Entidade europeia pressiona federação mundial sobre governança e venda de direitos da Copa",
+      "chapter": "2026/10/20",
+      "news": 2,
+      "theme": "crise-fifa"
+    },
+    {
+      "date": "2026-10-25",
+      "title": "Ederson brilha e Douglas Luiz marca na vitória da Juventus",
+      "subtitle": "Goleiro da Seleção destaca-se em partida de oito gols, enquanto Douglas Luiz abre o placar pela Juventus",
+      "chapter": "2026/10/25",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-10-27",
+      "title": "Vinicius Jr cai para 17º no ranking da Bola de Ouro 2026",
+      "subtitle": "Jogador sai do top 10 dos brasileiros, pior colocação desde 2022",
+      "chapter": "2026/10/27",
+      "news": 2,
+      "theme": "fim-de-ciclo"
+    },
+    {
+      "date": "2026-10-30",
+      "title": "Ancelotti convoca 26 atletas para amistosos contra Japão e Singapura",
+      "subtitle": "Lista oficial inclui jovens como Endrick e Estêvão; Allan estreia; Gabigol fica de fora",
+      "chapter": "2026/10/30",
+      "news": 5,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-10-31",
+      "title": "Alisson Santana é convocado e brilha com dois gols pelo Shakhtar",
+      "subtitle": "Meia‑atacante de 21 anos recebe primeira convocação e marca na vitória 2‑0 do Shakhtar sobre o Obolon‑Brovar",
+      "chapter": "2026/10/31",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "André é convocado para a Seleção Brasileira",
+      "subtitle": "Volante destaca conselhos de Clarence Seedorf e mira vaga nas próximas eliminatórias",
+      "chapter": "2026/11/03",
+      "news": 3,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Mourinho anuncia fim da suspensão de Vini Jr. e reforça Brasil",
+      "subtitle": "Treinador do PSG afirma que Vini Jr. volta ao time após cumprir quatro jogos de suspensão, podendo ser convocado para a Seleção.",
+      "chapter": "2026/11/04",
+      "news": 1,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "Patetuci projeta estreia da Seleção Sub-17 no Mundial",
+      "subtitle": "Técnico indica testes táticos na Granja Comary e alerta para a postura da Irlanda na partida inaugural",
+      "chapter": "2026/11/05",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Brasil enfrenta Japão em amistoso decisivo antes da Copa 2030",
+      "subtitle": "Seleção Brasileira se prepara para a Copa 2030 com duelo contra o Japão; Tashima anuncia candidatura à FIFA",
+      "chapter": "2026/11/06",
+      "news": 2,
+      "theme": "campo"
+    },
+    {
+      "date": "2026-11-07",
+      "title": "Mourinho minimiza ausência de Vinícius Júnior",
+      "subtitle": "Técnico português afirma que a suspensão não compromete o coletivo da equipe",
+      "chapter": "2026/11/07",
+      "news": 1,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Ancelotti elogia nova geração brasileira e aponta jovens para a Seleção",
+      "subtitle": "Técnico italiano destaca qualidade dos jovens e sugere oportunidades nas próximas convocações da Seleção masculina",
+      "chapter": "2026/11/10",
+      "news": 1,
+      "theme": "nova-geracao"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "Infantino pode ser intimado pelo Congresso dos EUA em 2027",
+      "subtitle": "Presidente da FIFA enfrenta risco de intimação nos EUA, enquanto Brasil lida com dúvidas na lista de convocados e recuperação de Rodrygo.",
+      "chapter": "2026/11/11",
+      "news": 6,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Jonathan Jesus recebe primeira convocação à Seleção Brasileira",
+      "subtitle": "Zagueiro do Cruzeiro celebra a chamada e promete lutar por lugar fixo na equipe nacional",
+      "chapter": "2026/11/12",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "Integração Sub‑20 acelera renovação da Seleção",
+      "subtitle": "CBF intensifica vínculo entre a base e a equipe principal sob Ancelotti, mirando o Sul‑Americano de janeiro",
+      "chapter": "2026/11/13",
+      "news": 2,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-11-14",
+      "title": "Rayan tem edema no tornozelo e pode perder amistoso contra o Japão",
+      "subtitle": "Ancelotti avalia André Luiz e Gabriel Bontempo como substitutos enquanto a escalação oficial ainda não foi confirmada",
+      "chapter": "2026/11/14",
+      "news": 6,
+      "theme": "nova-geracao"
+    },
+    {
+      "date": "2026-11-15",
+      "title": "Brasil perde para o Japão e escorrega no ranking FIFA",
+      "subtitle": "Seleção comandada por Ancelotti sofre derrota por 3 a 2 em amistoso em Singapura, caindo na classificação mundial",
+      "chapter": "2026/11/15",
+      "news": 2,
+      "theme": "campo"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Brasil perde para o Japão apesar de Vini Jr. marcar dois",
+      "subtitle": "Seleção sofre derrota em amistoso em Singapura, com gol decisivo nos minutos finais",
+      "chapter": "2026/11/16",
+      "news": 1,
+      "theme": "campo"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Brasil estreia contra Singapura com novidades de Ancelotti",
+      "subtitle": "Seleção entra em campo na última janela FIFA de 2026, com Endrick e Vini Jr. entre as mudanças",
+      "chapter": "2026/11/17",
+      "news": 5,
+      "theme": "campo"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Brasil goleia Singapura por 7 a 0, mas tática deixa dúvidas",
+      "subtitle": "Seleção vence 7 a 0 em amistoso, mas adversário fraco impede avaliação clara da nova formação de Rayan",
+      "chapter": "2026/11/19",
+      "news": 1,
+      "theme": "campo"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "William Gomes almeja vaga na Seleção: esperança e renovação",
+      "subtitle": "Atacante celebra renovação com o Porto e busca convocação da CBF rumo à Copa 2030",
+      "chapter": "2026/11/20",
+      "news": 1,
+      "theme": "reconstrucao"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "João Pedro fora da Seleção por lesão muscular",
+      "subtitle": "Atacante do Chelsea, convocado por Xabi Alonso, será substituído nas próximas partidas da Seleção",
+      "chapter": "2026/11/21",
+      "news": 1,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "Vinicius Junior brilha na virada do Real Madrid sobre o Celta",
+      "subtitle": "O atacante entrou no segundo tempo, participou dos dois gols e ajuda o clube a se aproximar da liderança da LaLiga",
+      "chapter": "2026/11/22",
+      "news": 1,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Mbappé entrega troféu a Vinícius Jr após vitória do Real",
+      "subtitle": "Vini celebra MVP e abraços no vestiário após 5 a 1 sobre o PSV na Champions League",
+      "chapter": "2026/11/25",
+      "news": 4,
+      "theme": "mercado"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "CBF intensifica monitoramento da base rumo à Copa 2030",
+      "subtitle": "Comissão técnica de Ancelotti acompanha jovens talentos das categorias Sub‑15, Sub‑17 e Sub‑20",
+      "chapter": "2026/11/28",
+      "news": 1,
+      "theme": "nova-geracao"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Mourinho defende Vini Jr. após vaias em derrota do Real Madrid",
+      "subtitle": "Treinador elogia profissionalismo do atacante mesmo após a derrota por 2 a 1 para o Alavés",
+      "chapter": "2026/11/29",
+      "news": 1,
+      "theme": "mercado"
+    }
+  ],
+  "methodology": {
+    "classification": "Cada notícia foi classificada no tema com mais termos-semente presentes no título, subtítulo e resumo original.",
+    "entities": "Contagem de notícias em que cada pessoa, clube ou competição aparece, com lista curada de nomes e aliases.",
+    "unmapped": 2,
+    "unmappedExamples": [
+      {
+        "date": "2026-07-29",
+        "title": "Alemanha quer sediar Copa do Mundo em 2038 ou 2042, diz dirigente",
+        "source": "UOL Esporte",
+        "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/07/29/alemanha-sede-copa-2038-ou-2042-dirigente.ghtm"
+      },
+      {
+        "date": "2026-08-29",
+        "title": "Destaque na Copa de 2022, marroquino não emplaca e vai para o 5º clube",
+        "source": "UOL Esporte",
+        "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/08/29/destaque-copa-qatar-vai-para-quinto-clube-em-quatro-anos.ghtm"
+      }
+    ]
+  }
+}

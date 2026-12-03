@@ -11,7 +11,7 @@ vi.mock("@/lib/llm", () => ({
   callLLM: vi.fn(),
 }));
 
-import { ResearcherAgent } from "@/agents/researcher";
+import { ResearcherAgent, isRelevant } from "@/agents/researcher";
 import { callLLM } from "@/lib/llm";
 import { fetchAllRss } from "@/lib/rss";
 
@@ -608,5 +608,108 @@ describe("ResearcherAgent", () => {
     expect(result.success).toBe(true);
     const titles = ((result.data as { news: { titulo: string }[] }).news).map((n) => n.titulo);
     expect(titles).toContain("Olho neles: conheça a promissora geração grega");
+  });
+});
+
+describe("filtro de contexto — limpeza 2026", () => {
+  const cases: Array<[string, string, string]> = [
+    [
+      "seleção feminina (Kerolin)",
+      "Kerolin sofre lesão no Barcelona e será desfalque para convocação da seleção brasileira feminina",
+      "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/11/09/kerolin-sofre-lesao-no-barcelona-e-sera-desfalque-para-convocacao-da-selecao-brasileira-feminina.ghtml",
+    ],
+    [
+      "convocação da seleção feminina ao vivo",
+      "Convocação da seleção brasileira feminina - Assista ao vivo",
+      "https://ge.globo.com/futebol/selecao-brasileira/ao-vivo/convocacao-da-selecao-brasileira-feminina-assista-ao-vivo.ghtml",
+    ],
+    [
+      "técnico da seleção feminina (Arthur Elias)",
+      "Arthur Elias prepara mudanças e quer seleção brasileira mais dominante contra a Argentina",
+      "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/10/12/arthur-elias-prepara-mudancas-e-quer-selecao-brasileira-mais-dominante-contra-a-argentina.ghtml",
+    ],
+    [
+      "outro esporte (taekwondo)",
+      "Maria Clara Pacheco chega ao 9º título pós-Paris e consolida domínio rumo a 2028",
+      "https://ge.globo.com/taekwondo/noticia/2026/09/23/maria-clara-pacheco-chega-ao-9o-titulo-pos-paris-e-consolida-dominio-rumo-a-2028.ghtml",
+    ],
+    [
+      "outro esporte (Olimpíadas de Inverno)",
+      "Lucas Pinheiro ganha rena ao vencer etapa na Copa do Mundo e a batiza em homenagem à avó",
+      "https://ge.globo.com/olimpiadas-de-inverno/noticia/2026/11/15/lucas-pinheiro-ganha-rena-ao-vencer-etapa-na-copa-do-mundo-e-a-batiza-em-homenagem-a-avo.ghtml",
+    ],
+    [
+      "outro esporte (UFC)",
+      "Carlos Prates e Michael Morales trocam farpas e esquentam o clima antes do UFC 336",
+      "https://www.uol.com.br/esporte/ultimas-noticias/ag-fight/2026/10/25/carlos-prates-e-michael-morales-trocam-farpas-e-esquentam-o-clima-antes-do-ufc-336.htm",
+    ],
+    [
+      "conteúdo de serviço (onde assistir)",
+      "Singapura x Brasil: onde assistir ao vivo, horário e escalações",
+      "https://ge.globo.com/futebol/selecao-brasileira/noticia/2026/11/16/singapura-x-brasil-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+    ],
+    [
+      "listicle de Data FIFA",
+      "O que fazer na Data Fifa? Os melhores filmes e séries sobre futebol",
+      "https://placar.com.br/placar/o-que-fazer-na-data-fifa-os-melhores-filmes-e-series-sobre-futebol",
+    ],
+    [
+      "jogador estrangeiro (Fabián Ruiz)",
+      "Fabián Ruiz revela qual foi seu troféu favorito; confira",
+      "https://placar.com.br/futebol-europeu/fabian-ruiz-aponta-copa-do-mundo-como-conquista-preferida",
+    ],
+    [
+      "jogador estrangeiro (Jobe Bellingham)",
+      "Jobe Bellingham comemora chance de jogar com o irmão na seleção da Inglaterra",
+      "https://placar.com.br/futebol-europeu/jobe-bellingham-celebra-convocacao-com-o-irmao-jude-na-inglaterra",
+    ],
+    [
+      "jogadora convocada (Isabela)",
+      "Convocada para amistosos da Seleção, Isabela sente problema muscular em jogo do PSG",
+      "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/11/18/convocada-para-amistosos-da-selecao-isabela-sente-problema-muscular-em-jogo-do-psg.ghtml",
+    ],
+    [
+      "página de jogo de liga estrangeira",
+      "Monaco, de Filipe Luís, e Lille, de Davide Ancelotti, empatam no Francês",
+      "https://ge.globo.com/futebol/futebol-internacional/futebol-frances/jogo/25-10-2026/monaco-lille.ghtml",
+    ],
+    [
+      "convocação de outra seleção",
+      "Colômbia divulga convocação com quatro jogadores que atuam no Brasil",
+      "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/09/17/colombia-divulga-convocacao-com-tres-jogadores-que-atuam-no-brasil.ghtml",
+    ],
+    [
+      "conteúdo fora do esporte",
+      "Claude FDE: learning path para dominar engenharia de IA",
+      "https://www.aicodex.to/articles/claude-fde-learning-path",
+    ],
+  ];
+
+  it.each(cases)("exclui %s", (_label, title, url) => {
+    expect(isRelevant(title, "", url)).toBe(false);
+  });
+
+  it("mantém notícias da Seleção masculina", () => {
+    expect(
+      isRelevant(
+        "Vini Jr. marca duas vezes, mas não evita derrota do Brasil para o Japão",
+        "Seleção Brasileira perde por 3 a 2 em amistoso disputado em Singapura.",
+        "https://ge.globo.com/futebol/selecao-brasileira/jogo/14-11-2026/japao-brasil.ghtml",
+      ),
+    ).toBe(true);
+    expect(
+      isRelevant(
+        "Brasil goleia Singapura por 7 a 0, mas tática deixa dúvidas",
+        "Seleção Brasileira vence amistoso em Singapura com atuação de Rayan.",
+        "https://ge.globo.com/blogs/completando-a-jogada/post/2026/11/18/goleada.ghtml",
+      ),
+    ).toBe(true);
+    expect(
+      isRelevant(
+        "Jair recebe primeira convocação à Seleção",
+        "Zagueiro do Nottingham Forest foi chamado por Ancelotti para os amistosos.",
+        "https://placar.com.br/selecao-brasileira/jair-exalta-aprendizado",
+      ),
+    ).toBe(true);
   });
 });
